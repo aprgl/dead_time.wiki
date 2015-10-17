@@ -5,3 +5,5 @@ The Dead Time Control Block is a simple VHDL block to ensure that devices don't 
 
 The block is fairly simple consisting of a state machine and a counter
 
+
+Versioning: (Major version).(Minor version).(Revision number)
