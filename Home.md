@@ -1,0 +1,7 @@
+# Welcome to the dead_time wiki!
+---
+
+The Dead Time Control Block is a simple VHDL block to ensure that devices don't experience [shoot through current](https://www.maximintegrated.com/en/glossary/definitions.mvp/term/shoot-through-current/gpk/1040). 
+
+The block is fairly simple consisting of a state machine and a counter
+
